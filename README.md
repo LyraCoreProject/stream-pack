@@ -1,5 +1,7 @@
 # stream-pack
 
+This experiment is separate from LyraCore 0.1. Use an unmodified build 5875 client to play on LyraCore.
+
 `stream-pack.py` prepares a World of Warcraft 1.12.1 client's `Data` folder so a server can stream
 it to the [benilla](https://github.com/samwhosung/benilla) client over HTTP. No game files are in
 this repository: each server operator runs the script on a client they own.
@@ -106,3 +108,9 @@ the original.
 ## License
 
 MIT OR Apache-2.0, at your option. See `LICENSE-MIT` and `LICENSE-APACHE`.
+
+## LyraCore community
+
+[Website](https://lyracoreproject.github.io/) · [Docs](https://lyracoreproject.github.io/docs/) · [Discord](https://discord.gg/Gakp3XF3D4)
+
+This project is not affiliated with, endorsed by or sponsored by Blizzard Entertainment, Inc. World of Warcraft is a trademark of Blizzard Entertainment, Inc. LyraCore ships no game client and no game files: you need your own 1.12.1 client.
